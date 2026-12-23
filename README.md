@@ -134,3 +134,9 @@ oplus_secure_guard_new
 ## 参考源码
 
 [oplus_secure_harden.c](https://github.com/Oneplus-Ce5/android_kernel_modules_oneplus_mt6897/blob/lineage-22.2/oplus/kernel/secureguard/gki2.0/rootguard_new/oplus_secure_harden.c)
+
+## 许可
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+**MITNC-1.0（MIT + No Claude License）**，全文见 [`LICENSE`](LICENSE)。
